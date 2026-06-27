@@ -1,0 +1,247 @@
+/* ===== GLOBAL ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #fff7e6,
+    #ffe4ec,
+    #f8d9ff
+  );
+
+  min-height: 100vh;
+}
+
+/* ===== CONTAINER ===== */
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+/* ===== HEADER ===== */
+
+.header {
+  background: linear-gradient(
+    135deg,
+    #ffb86c,
+    #ff8fab,
+    #cba6f7
+  );
+
+  color: white;
+
+  text-align: center;
+
+  padding: 45px;
+
+  border-radius: 25px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 3.5rem;
+}
+
+.header p {
+  margin-top: 15px;
+  font-size: 1.2rem;
+}
+
+/* ===== CARDS ===== */
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+
+  padding: 25px;
+
+  margin-bottom: 20px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+  transition: 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card h2 {
+  color: #ff6f91;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: #ffb86c;
+}
+
+.card p,
+.card li {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+/* ===== DASHBOARD CARDS ===== */
+
+.dashboard-card {
+  cursor: pointer;
+}
+
+/* ===== BUTTONS ===== */
+
+.enter-button,
+.back-button {
+  border: none;
+
+  background: white;
+
+  color: #ff6f91;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.enter-button {
+  padding: 18px 35px;
+  font-size: 1.2rem;
+  border-radius: 40px;
+}
+
+.back-button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 25px;
+}
+
+.enter-button:hover,
+.back-button:hover {
+  transform: scale(1.05);
+
+  background: #fff5f8;
+}
+
+/* ===== LISTS ===== */
+
+ul {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* ===== TASKS ===== */
+
+label {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  margin-bottom: 15px;
+
+  font-size: 1.1rem;
+}
+
+input[type="checkbox"] {
+  transform: scale(1.3);
+}
+
+/* ===== PROGRESS BAR ===== */
+
+.progress-bar {
+  width: 100%;
+
+  height: 16px;
+
+  background: #eee;
+
+  border-radius: 50px;
+
+  overflow: hidden;
+
+  margin-top: 12px;
+}
+
+.progress-fill {
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    #ffb86c,
+    #ff6f91
+  );
+
+  border-radius: 50px;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+  text-align: center;
+
+  padding: 25px;
+
+  color: white;
+
+  font-weight: 600;
+}
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+.delete-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 768px) {
+  .header {
+    padding: 30px;
+  }
+
+  .header h1 {
+    font-size: 2.3rem;
+  }
+
+  .header p {
+    font-size: 1rem;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .enter-button,
+  .back-button {
+    width: 100%;
+  }
+}

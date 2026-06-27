@@ -1,0 +1,12 @@
+# Ignore dependencies
+node_modules/
+**/node_modules/
+
+# Ignore environment variables
+backend/.env
+
+# Build output
+dist/
+
+# Logs
+npm-debug.log*
